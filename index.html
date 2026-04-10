@@ -4,6 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>志木市デジタル回覧板・志木市役所AIコンシェルジュ</title>
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2757a5">
+  <link rel="apple-touch-icon" href="IMG_4059.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="志木お助け隊">
+
   <style>
     * { box-sizing: border-box; }
 
@@ -416,10 +424,7 @@
   <div class="wrap">
     <div class="hero-wrap">
       <div class="hero-card">
-        <img
-          class="hero-img"
-          src="https://drive.google.com/thumbnail?id=1TBBGsm6XypE701Q6guwWm5RcuCUx5_s_&sz=w1600"
-          alt="志木市デジタル回覧板">
+        <img class="hero-img" src="https://drive.google.com/thumbnail?id=1TBBGsm6XypE701Q6guwWm5RcuCUx5_s_&sz=w1600" alt="志木市デジタル回覧板">
       </div>
     </div>
 
@@ -431,10 +436,7 @@
 
     <div class="hero-wrap">
       <div class="hero-card">
-        <img
-          class="hero-img"
-          src="https://drive.google.com/thumbnail?id=15TLn-8XevnHqPIvSIt5hu2yuuRgwviYz&sz=w1600"
-          alt="志木市役所AIコンシェルジュ">
+        <img class="hero-img" src="https://drive.google.com/thumbnail?id=15TLn-8XevnHqPIvSIt5hu2yuuRgwviYz&sz=w1600" alt="志木市役所AIコンシェルジュ">
       </div>
     </div>
 
@@ -515,32 +517,24 @@
     function extractYouTubeId(url) {
       const s = String(url || '').trim();
       if (!s) return '';
-
       let m = s.match(/[?&]v=([a-zA-Z0-9_-]{6,})/);
       if (m && m[1]) return m[1];
-
       m = s.match(/youtu\.be\/([a-zA-Z0-9_-]{6,})/);
       if (m && m[1]) return m[1];
-
       m = s.match(/youtube\.com\/embed\/([a-zA-Z0-9_-]{6,})/);
       if (m && m[1]) return m[1];
-
       m = s.match(/youtube\.com\/shorts\/([a-zA-Z0-9_-]{6,})/);
       if (m && m[1]) return m[1];
-
       return '';
     }
 
     function extractDriveId(url) {
       const s = String(url || '').trim();
       if (!s) return '';
-
       let m = s.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
       if (m && m[1]) return m[1];
-
       m = s.match(/[?&]id=([a-zA-Z0-9_-]+)/);
       if (m && m[1]) return m[1];
-
       return '';
     }
 
